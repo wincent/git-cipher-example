@@ -1,0 +1,9 @@
+magic = dev.wincent.git-cipher
+url = https://github.com/wincent/git-cipher/blob/main/PROTOCOL.md
+version = 2
+algorithm = aes-256-cbc
+filename = "fifteen-bytes"
+iv = 32988d6837d541e3a5d70433b54037f3
+ciphertext =
+cfec4f2b30cc2c158fb2da262ca150f2
+hmac = a01048e73b6880d75058de78a00f141f4c68b3d27ef5637f7b95cddf03ad8fbd

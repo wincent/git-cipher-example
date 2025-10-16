@@ -1,0 +1,9 @@
+magic = dev.wincent.git-cipher
+url = https://github.com/wincent/git-cipher/blob/main/PROTOCOL.md
+version = 2
+algorithm = aes-256-cbc
+filename = "spaces in name"
+iv = cd3c6edc244e4d8e091873ea2a4a4713
+ciphertext =
+12dcff4b479bc608fbab5990b08344d4
+hmac = bb3910422a55ca72bffb8aa0b16ac3695a266c23aff613ad78da0b5760bc8bbe

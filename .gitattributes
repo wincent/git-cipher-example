@@ -1,0 +1,5 @@
+empty-file	diff=git-cipher	filter=git-cipher	merge=git-cipher
+file	diff=git-cipher	filter=git-cipher	merge=git-cipher
+fifteen-bytes	diff=git-cipher	filter=git-cipher	merge=git-cipher
+single-byte	diff=git-cipher	filter=git-cipher	merge=git-cipher
+"spaces in name"	diff=git-cipher	filter=git-cipher	merge=git-cipher
